@@ -1,0 +1,82 @@
+.home-section-nav { display: flex; justify-content: flex-end; gap: 27px; padding-top: 20px; color: #696969; font-size: .88rem; }
+.home-section-nav a:hover { color: var(--orange); }
+.hero-inner { padding-top: 42px; padding-bottom: 65px; }
+.hero-footnote { display: flex; gap: 17px; flex-wrap: wrap; margin-top: 23px; color: #777; font-size: .84rem; }
+.hero-footnote span + span { border-left: 1px solid #d8d8d8; padding-left: 17px; }
+.section-kicker { margin: 0 0 11px; color: var(--orange); font-size: .92rem; font-weight: 650; }
+.section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 22px; margin-bottom: 30px; }
+.section-heading h2, .faq-intro h2, .contact-copy h2, .closing-section h2 { font-family: var(--sans); font-size: clamp(1.65rem, 2.8vw, 2.25rem); line-height: 1.5; letter-spacing: -.035em; margin: 0; font-weight: 750; }
+.workflow-section { padding: 55px 0 70px; }
+.workflow-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 35px; }
+.workflow-grid article { border-top: 1px solid #d9d9d9; padding-top: 24px; }
+.workflow-symbol { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #e1d6d1; border-radius: 50%; font-size: 1.3rem; color: var(--orange); }
+.workflow-grid h3 { font-size: 1.15rem; margin: 20px 0 10px; }
+.workflow-grid p { margin: 0 0 15px; line-height: 1.9; color: #68615d; }
+.workflow-grid a { color: var(--orange); font-size: .94rem; font-weight: 650; }
+.faq-section { background: #f7f7f7; padding: 68px 0; }
+.faq-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
+.faq-intro > p:not(.section-kicker) { color: #696969; line-height: 1.8; max-width: 20em; margin: 18px 0; }
+.faq-list { display: grid; align-content: start; }
+.faq-list details { border-bottom: 1px solid #dddddd; }
+.faq-list summary { cursor: pointer; list-style: none; font-size: 1.05rem; font-weight: 600; padding: 21px 36px 21px 0; position: relative; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; font-size: 1.4rem; font-weight: 400; position: absolute; right: 5px; top: 16px; color: #8d8d8d; }
+.faq-list details[open] summary::after { content: "−"; color: var(--orange); }
+.faq-list details[open] summary { color: var(--orange); }
+.faq-list p { color: #625c58; margin: -4px 30px 23px 0; line-height: 1.9; }
+.contact-section { padding: 76px 0; display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; }
+.contact-copy > p:not(.section-kicker) { color: #68615d; max-width: 26em; margin: 18px 0 30px; line-height: 1.9; }
+.contact-channel { display: flex; align-items: center; gap: 13px; background: #252525; color: #fff; padding: 23px 18px; border-radius: 12px; max-width: 450px; transition: transform .2s; }
+.contact-channel:hover { transform: translateY(-3px); }
+.contact-monogram { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; font-size: 1.3rem; background: #fff; color: #292929; flex: none; }
+.contact-channel strong { display: block; font-size: 1rem; font-weight: 600; }
+.contact-channel small { color: #c5c5c5; font-size: .85rem; }
+.channel-label { margin-left: auto; font-size: .8rem; color: #d1d1d1; white-space: nowrap; }
+.support-form { display: grid; gap: 17px; align-content: start; background: #fafafa; border: 1px solid #eeeeee; padding: 27px; border-radius: 15px; }
+.support-form label { display: grid; gap: 7px; font-size: .94rem; font-weight: 600; }
+.support-form .field { background: #ffffff; border-color: #d9d9d9; font-size: .94rem; font-weight: 400; resize: vertical; }
+.support-form > .button { justify-self: start; }
+#support-result { border-top: 1px solid #ddd; padding-top: 16px; }
+#support-result .text-button { margin-top: 10px; }
+#support-copy-status { margin: 0; color: #757575; font-size: .85rem; line-height: 1.7; }
+.closing-section { padding: 40px 45px; margin-bottom: 65px; border-radius: 17px; background: #f6f3f1; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.closing-section h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.closing-section .button { flex: none; }
+.footer nav { display: flex; gap: 24px; font-size: .86rem; }
+.footer nav a:hover { color: var(--orange); }
+.phone-dialog { width: min(450px, calc(100% - 32px)); max-height: 90vh; overflow: auto; border: 1px solid #e5e5e5; border-radius: 18px; padding: 30px; background: #fff; color: #292929; box-shadow: 0 25px 70px #0003; }
+.phone-dialog::backdrop { background: #1118; backdrop-filter: blur(3px); }
+.phone-heading { display: flex; justify-content: space-between; align-items: center; }
+.phone-badge { font-size: .8rem; color: var(--orange); font-weight: 650; margin: 24px 0 8px; }
+.phone-dialog h2 { margin: 0; font-size: 1.65rem; }
+.phone-intro { font-size: .9rem; color: #747474; line-height: 1.8; margin: 12px 0 24px; }
+.phone-dialog label { display: grid; gap: 8px; margin-bottom: 17px; font-size: .95rem; font-weight: 600; }
+.phone-dialog .field { border-color: #d8d8d8; font-size: 1rem; font-weight: 400; }
+.phone-code-row { display: flex; gap: 8px; }
+.phone-code-row input { flex: 1; min-width: 0; }
+.phone-code-row .button { font-size: .83rem; flex: none; padding-inline: 10px; font-weight: 500; border-color: #d8d8d8; }
+.phone-test-box { border: 1px dashed #c8c8c8; border-radius: 9px; padding: 12px 15px; font-size: .85rem; }
+.phone-test-box strong { display: block; font-size: 1.7rem; letter-spacing: .18em; font-family: ui-monospace, monospace; color: var(--orange); }
+.phone-test-box small { display: block; color: #747474; }
+.phone-error { color: #b42318; font-size: .9rem; min-height: 22px; }
+.phone-submit { width: 100%; }
+@media (max-width: 730px) {
+  .home-section-nav { justify-content: center; gap: 18px; font-size: .8rem; padding-top: 15px; }
+  .hero-inner { padding-top: 29px; }
+  .hero-footnote { gap: 9px; font-size: .8rem; }
+  .hero-footnote span + span { padding-left: 9px; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .workflow-section { padding-block: 30px 42px; }
+  .workflow-grid { grid-template-columns: 1fr; gap: 26px; }
+  .workflow-grid article { padding-top: 20px; }
+  .faq-section { padding-block: 42px; }
+  .faq-layout, .contact-section { grid-template-columns: 1fr; gap: 25px; }
+  .faq-list summary { font-size: 1rem; }
+  .contact-section { padding-block: 43px; }
+  .support-form { padding: 20px; }
+  .closing-section { flex-direction: column; align-items: flex-start; padding: 28px; margin-bottom: 35px; }
+  .footer { flex-wrap: wrap; padding-block: 20px; gap: 15px; }
+  .footer > span { width: 100%; }
+  .footer nav { gap: 14px; }
+  .phone-dialog { padding: 23px; }
+}

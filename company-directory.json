@@ -1,0 +1,314 @@
+{
+  "docs": [
+    {
+      "id": "official-china-mobile",
+      "kind": "market",
+      "title": "中国移动通信集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国移动通信集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://job.10086.cn/index.html",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "官方招聘平台",
+            "documentUrl": "https://job.10086.cn/index.html",
+            "originalUrl": "https://job.10086.cn/index.html",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-china-telecom",
+      "kind": "market",
+      "title": "中国电信集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国电信集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://job.chinatelecom.com.cn/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "官方招聘平台",
+            "documentUrl": "https://job.chinatelecom.com.cn/",
+            "originalUrl": "https://job.chinatelecom.com.cn/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-cisri",
+      "kind": "market",
+      "title": "中国钢研科技集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国钢研科技集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "http://gangyan.zhiye.com/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "招聘渠道核验来源",
+            "documentUrl": "https://www.cisri.com.cn/rlzy/rczm.htm",
+            "originalUrl": "http://gangyan.zhiye.com/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-chnenergy",
+      "kind": "market",
+      "title": "国家能源投资集团有限责任公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "国家能源投资集团有限责任公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://zhaopin.chnenergy.com.cn/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "招聘渠道核验来源",
+            "documentUrl": "https://zhaopin.chnenergy.com.cn/annc/showfagg?id=a811e549-f44c-4eef-a12f-c1bdb2c8d2f5&kinds=2",
+            "originalUrl": "https://zhaopin.chnenergy.com.cn/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-cnpc",
+      "kind": "market",
+      "title": "中国石油天然气集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国石油天然气集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://zhaopin.cnpc.com.cn/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "招聘渠道核验来源",
+            "documentUrl": "https://hgxy.sdipct.edu.cn/info/1789/28311.htm",
+            "originalUrl": "https://zhaopin.cnpc.com.cn/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-sinopec",
+      "kind": "market",
+      "title": "中国石油化工集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国石油化工集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://job.sinopec.com/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "官方招聘平台",
+            "documentUrl": "https://job.sinopec.com/",
+            "originalUrl": "https://job.sinopec.com/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-sgcc",
+      "kind": "market",
+      "title": "国家电网有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "国家电网有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://zhaopin.sgcc.com.cn/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "招聘渠道核验来源",
+            "documentUrl": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=c99819192fae40f784b849e78cd1546e",
+            "originalUrl": "https://zhaopin.sgcc.com.cn/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-cnnc",
+      "kind": "market",
+      "title": "中国核工业集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国核工业集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://cnnc.zhiye.com/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "官方招聘平台",
+            "documentUrl": "https://cnnc.zhiye.com/",
+            "originalUrl": "https://cnnc.zhiye.com/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-csg",
+      "kind": "market",
+      "title": "中国南方电网有限责任公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国南方电网有限责任公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://zhaopin.csg.cn/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "招聘渠道核验来源",
+            "documentUrl": "https://zhaopin.csg.cn/#/notice-details?id=D3A1B700239145C9A6C314F7B73819A7&recuitType=1",
+            "originalUrl": "https://zhaopin.csg.cn/",
+            "row": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "official-cnooc",
+      "kind": "market",
+      "title": "中国海洋石油集团有限公司",
+      "blocks": [],
+      "updatedAt": 1796971038322,
+      "market": {
+        "type": "entry",
+        "company": "中国海洋石油集团有限公司",
+        "title": "官方招聘入口",
+        "nature": "央企",
+        "location": "全国（以具体岗位为准）",
+        "batch": "",
+        "description": "具体招聘单位、岗位及当期安排以招聘官网公告为准。",
+        "published": "",
+        "deadline": "",
+        "url": "https://cnooc.zhaopin.com/",
+        "referenceYear": "",
+        "historicalStart": "",
+        "historicalEnd": "",
+        "uploadedAt": 1796971038322,
+        "sources": [
+          {
+            "name": "官方招聘平台",
+            "documentUrl": "https://cnooc.zhaopin.com/",
+            "originalUrl": "https://cnooc.zhaopin.com/",
+            "row": ""
+          }
+        ]
+      }
+    }
+  ]
+}

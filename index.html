@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="职有你，把面试准备、实习经历和每轮复盘收进一个求职工作台，附 Edge 网申表单助手。">
+  <meta name="theme-color" content="#ffffff">
+  <title>职有你 · 求职工作台</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="navigation.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="static-mode.js"></script>
+  <script src="tracker.js" defer></script>
+  <script src="market.js" defer></script>
+  <script src="cloud.js" defer></script>
+  <script src="phone-login.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container top-inner">
+      <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">职</span><span>职有你</span></a>
+      <div id="animated-nav" aria-label="主导航">
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#prepare">工作台</a>
+        <a href="#market">岗位市场</a>
+        <a href="#applications">投递流程表</a>
+        <a href="#extension">Edge 插件</a>
+      </nav>
+      </div>
+      <div class="top-actions">
+        <a class="button nav-cta" id="nav-cta" href="#prepare">打开工作台</a>
+        <span class="static-preview-label">GitHub 预览 · 资料仅存当前浏览器</span><a class="button secondary" id="account-link" target="_top" hidden>登录 / 注册</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home-view" class="view">
+    <section class="hero">
+      <nav class="container home-section-nav" aria-label="首页内容">
+        <a href="#features">产品功能</a><a href="#how-it-works">使用流程</a><a href="#faq">常见问题</a><a href="#contact">联系与反馈</a>
+      </nav>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 你的个人求职工作台</p>
+          <h1>把每一次面试<br>准备得<span>更从容</span></h1>
+          <p class="hero-description">把投递进度、实习经历和面试笔记放在一起。网申少填几遍，面试多准备一点。</p>
+          <a class="shiny-invitation" href="#prepare"><span class="shiny-text">赶快来体验吧！</span></a>
+          <div class="hero-actions">
+            <a class="button primary" href="#prepare">打开工作台</a>
+            <a class="button secondary" href="#extension">获取 Edge 插件</a>
+          </div>
+          <div class="hero-footnote"><span>自由写笔记</span><span>跟进投递进度</span><span>Edge 网申助手</span></div>
+        </div>
+
+        <div class="product-preview" aria-label="面试工作台界面示例">
+          <div class="preview-orbit" aria-hidden="true"></div>
+          <div class="preview-window">
+            <div class="preview-top"><span class="mini-brand">职</span> 面试工作台 <span class="preview-badge">示例</span></div>
+            <div class="preview-content">
+              <div class="preview-sidebar">
+                <div class="preview-caption">我的文档</div>
+                <div class="preview-active">面试准备</div>
+                <div class="preview-nav-item">面试复盘</div>
+                <div class="preview-nav-item">我的经历库</div>
+              </div>
+              <div class="preview-page">
+                <div class="preview-kicker">面试准备 / 经营分析</div>
+                <div class="preview-title">经营分析实习生</div>
+                <div class="preview-line"></div>
+                <div class="preview-section">准备方向</div>
+                <div class="preview-task">如何拆解转化率下降？</div>
+                <div class="preview-task">讲一个从数据到建议的项目</div>
+                <div class="preview-section">想问面试官的问题</div>
+              </div>
+            </div>
+          </div>
+          <div class="preview-sticker"><span class="sticker-icon" aria-hidden="true">✓</span><span><strong>一面复盘</strong><small>记录真题、追问和改进</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="concerns-section" aria-labelledby="concerns-title">
+      <div class="container concerns-heading">
+        <div><p class="eyebrow">找工作的这些时刻</p><h2 id="concerns-title">你是不是也想过…</h2></div>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">暂停滚动</button>
+      </div>
+      <div class="marquee-viewport" id="concerns-marquee">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <article class="concern-card"><span class="concern-topic">找岗位</span><p>到底该去哪儿，找到这么多岗位？</p></article>
+            <article class="concern-card"><span class="concern-topic">填网申</span><p>每天换一个系统，同样的信息还得再填一遍。</p></article>
+            <article class="concern-card"><span class="concern-topic">准备面试</span><p>换个岗位面试，又要从头梳理实习经历。</p></article>
+            <article class="concern-card"><span class="concern-topic">记笔记</span><p>明明准备过这个问题，笔记又放在哪了？</p></article>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <article class="concern-card"><span class="concern-topic">找岗位</span><p>到底该去哪儿，找到这么多岗位？</p></article>
+            <article class="concern-card"><span class="concern-topic">填网申</span><p>每天换一个系统，同样的信息还得再填一遍。</p></article>
+            <article class="concern-card"><span class="concern-topic">准备面试</span><p>换个岗位面试，又要从头梳理实习经历。</p></article>
+            <article class="concern-card"><span class="concern-topic">记笔记</span><p>明明准备过这个问题，笔记又放在哪了？</p></article>
+          </div>
+        </div>
+        <div class="marquee-track marquee-reverse">
+          <div class="marquee-group">
+            <article class="concern-card"><span class="concern-topic">讲经历</span><p>做了不少工作，要怎么讲出自己的贡献？</p></article>
+            <article class="concern-card"><span class="concern-topic">面试复盘</span><p>刚才那道追问，如果再答一次会怎么说？</p></article>
+            <article class="concern-card"><span class="concern-topic">整理问答</span><p>每次面试攒下来的真题，想好好留住。</p></article>
+            <article class="concern-card"><span class="concern-topic">准备明天</span><p>明天还有一场面试，想让准备更有头绪。</p></article>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <article class="concern-card"><span class="concern-topic">讲经历</span><p>做了不少工作，要怎么讲出自己的贡献？</p></article>
+            <article class="concern-card"><span class="concern-topic">面试复盘</span><p>刚才那道追问，如果再答一次会怎么说？</p></article>
+            <article class="concern-card"><span class="concern-topic">整理问答</span><p>每次面试攒下来的真题，想好好留住。</p></article>
+            <article class="concern-card"><span class="concern-topic">准备明天</span><p>明天还有一场面试，想让准备更有头绪。</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container feature-section" id="features" aria-labelledby="feature-title">
+      <p class="section-kicker">准备、记录，再向前一步</p>
+      <h2 id="feature-title">从面试准备到复盘</h2>
+      <div class="feature-grid">
+        <a class="feature-card" href="#prepare"><span class="feature-icon icon-peach" aria-hidden="true">▤</span><h3>岗位面试准备</h3><p>为每个目标岗位建一篇文档，按自己的思路写准备内容。</p><span class="feature-link">进入面试准备</span></a>
+        <a class="feature-card" href="#experience"><span class="feature-icon icon-gold" aria-hidden="true">▥</span><h3>我的经历库</h3><p>把实习、项目和工作整理成自己的笔记，面试前随时翻看。</p><span class="feature-link">查看经历库</span></a>
+        <a class="feature-card" href="#review"><span class="feature-icon icon-sage" aria-hidden="true">✓</span><h3>逐轮复盘</h3><p>分开记录每一轮的实际问题、回答和追问，把有价值的题留到下次准备。</p><span class="feature-link">进入面试复盘</span></a>
+      </div>
+    </section>
+    <section class="container home-extension">
+      <div class="home-extension-card">
+        <div><h2>少填几遍同样的网申表格</h2><p>在 Edge 里用已有资料辅助填写招聘表单，核对后由你提交。</p></div>
+        <a href="#extension" class="button secondary">查看插件与安装方式</a>
+      </div>
+    </section>
+
+    <section class="container workflow-section" id="how-it-works" aria-labelledby="workflow-title">
+      <div class="section-heading"><div><p class="section-kicker">开始使用</p><h2 id="workflow-title">把今天的准备，留给下一次面试</h2></div><a class="text-button" href="#prepare">进入工作台</a></div>
+      <div class="workflow-grid">
+        <article><span class="workflow-symbol" aria-hidden="true">＋</span><h3>先记下一个目标</h3><p>在投递流程表添加岗位，链接、城市和批次随时补充，面试进度自己掌握。</p><a href="#applications">打开投递流程表</a></article>
+        <article><span class="workflow-symbol" aria-hidden="true">▤</span><h3>按自己的思路准备</h3><p>为岗位写一篇准备文档，把做过的实习和项目整理成自己的表达。</p><a href="#prepare">写第一篇准备笔记</a></article>
+        <article><span class="workflow-symbol" aria-hidden="true">✓</span><h3>面完再留一点收获</h3><p>记住真实问题、追问和想改进的回答，下一次准备时随时翻看。</p><a href="#review">记一次面试复盘</a></article>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro"><p class="section-kicker">常见问题</p><h2 id="faq-title">开始之前，<br>你可能想知道</h2><p>使用中遇到其他问题，也可以直接告诉我们。</p><a href="#contact" class="text-button">联系与反馈</a></div>
+        <div class="faq-list">
+          <details><summary>第一次使用，从哪里开始？</summary><p>打开工作台，新建一篇面试准备文档即可。已经有目标岗位时，也可以先在投递流程表添加记录，再按岗位整理准备笔记。</p></details>
+          <details><summary>文档必须按固定模板填写吗？</summary><p>文档由你自由编写，可以设置正文和一至三级标题。投递记录的栏目也可以留空，状态支持自行输入。</p></details>
+          <details><summary>网申插件会替我提交简历吗？</summary><p>插件辅助填写招聘表单。填写完成后，回到招聘网页核对，并由你完成最终提交。</p></details>
+          <details><summary>文档和个人资料保存在哪里？</summary><p>登录后的工作台文档和投递记录保存到对应账号，支持导出备份。扩展里的简历、附件和网申资料保存在当前浏览器的扩展中。</p></details>
+          <details><summary>手机号登录现在可以使用吗？</summary><p>本地测试版支持手机号与测试验证码登录，验证码直接显示在测试窗口中，有效期为五分钟。当前线上站点使用 ChatGPT 账号认证。</p></details>
+          <details><summary>填写失败或内容不对，怎么反馈？</summary><p>记录招聘网站、对应字段和实际表现，再到下方整理反馈。截图请遮住身份证号、手机号等私密信息，便于说明问题。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="container contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy"><p class="section-kicker">联系与反馈</p><h2 id="contact-title">让下一次求职，<br>再顺手一点</h2><p>页面建议、插件填写问题，或你想增加的小功能，都可以告诉我们。</p>
+        <a class="contact-channel" href="https://github.com/Amiuelxy" target="_blank" rel="noopener noreferrer"><span class="contact-monogram" aria-hidden="true">@</span><span><strong>GitHub · Amiuelxy</strong><small>打开开发者主页</small></span><span class="channel-label">联系入口</span></a>
+      </div>
+      <form id="support-form" class="support-form">
+        <label>你想反馈什么<select name="category" class="field"><option>使用建议</option><option>网页填写问题</option><option>文档与投递记录</option><option>本地登录测试</option></select></label>
+        <label>问题描述<textarea name="description" class="field" rows="3" placeholder="写下遇到的问题，或你希望怎样改进"></textarea></label>
+        <label>复现步骤<textarea name="steps" class="field" rows="2" placeholder="例如在哪个页面，点击了什么"></textarea></label>
+        <button class="button primary" type="submit">整理反馈内容</button>
+        <div id="support-result" hidden><label>反馈内容<textarea id="support-message" class="field" rows="7" readonly></textarea></label><button type="button" id="support-copy" class="text-button">复制反馈</button></div>
+        <p id="support-copy-status" role="status">整理后复制内容，通过上方 GitHub 联系入口反馈。</p>
+      </form>
+    </section>
+    <section class="container closing-section">
+      <div><p class="section-kicker">从一篇笔记开始</p><h2>你的下一次面试，<br>现在就能开始准备。</h2></div><a class="button primary" href="#prepare">打开我的工作台</a>
+    </section>
+  </main>
+
+  <main id="workspace-view" class="view" hidden>
+    <div class="container workbench">
+      <aside class="workspace-nav" aria-label="工作台导航">
+        <div class="workspace-brand">我的工作台</div>
+          <a href="#prepare"><span class="workspace-icon icon-document" aria-hidden="true"></span> 面试准备</a>
+          <a href="#review"><span class="workspace-icon icon-review" aria-hidden="true"></span> 面试复盘</a>
+          <a href="#experience"><span class="workspace-icon icon-library" aria-hidden="true"></span> 我的经历库</a>
+          <a href="#questions"><span class="workspace-icon icon-chat" aria-hidden="true"></span> 通用问答库</a>
+          <a class="workspace-extension" href="#extension"><span class="workspace-icon icon-download" aria-hidden="true"></span> 获取 Edge 插件</a>
+      </aside>
+      <section class="library" aria-labelledby="library-title">
+        <div class="library-heading"><h1 id="library-title"></h1><p id="library-description"></p></div>
+        <label class="sr-only" for="search">搜索文档</label>
+        <input id="search" class="field search" type="search" placeholder="搜索标题或内容">
+        <div id="doc-list" class="doc-list"></div>
+        <section class="backup">
+          <h2>文档备份</h2>
+          <p id="storage-caption">文档保存在当前浏览器。</p>
+          <div class="backup-actions">
+            <button type="button" class="text-button" id="migrate" hidden>导入本机文档</button>
+            <button type="button" class="text-button" id="export">导出备份</button>
+            <button type="button" class="text-button" id="import">导入备份</button>
+            <input id="import-file" type="file" accept=".json,application/json" hidden>
+          </div>
+          <div class="backup-actions" id="sync-actions" hidden>
+            <button type="button" class="text-button" id="sync-retry">重试保存</button>
+            <button type="button" class="text-button" id="sync-latest" hidden>载入账号版本</button>
+          </div>
+        </section>
+      </section>
+      <section id="editor" class="editor" aria-label="文档编辑"></section>
+    </div>
+  </main>
+
+  <main id="market-view" class="view" hidden>
+    <section class="application-board container" aria-labelledby="market-title">
+      <div class="application-heading market-heading">
+        <h1 id="market-title">岗位市场</h1>
+      </div>
+      <div class="market-tabs" role="group" aria-label="市场分类">
+        <button type="button" data-market-type="job" aria-pressed="true">岗位信息</button>
+        <button type="button" data-market-type="entry" aria-pressed="false">公司招聘</button>
+      </div>
+      <div class="market-filters">
+        <label id="market-role-filter">岗位<input id="market-role" class="field" type="search" placeholder="搜索岗位名称"></label>
+        <label>公司<input id="market-company" class="field" type="search" list="market-companies" placeholder="选择或搜索公司"><datalist id="market-companies"></datalist></label>
+        <label>工作地点<input id="market-location" class="field" type="search" list="market-locations" placeholder="例如 北京"><datalist id="market-locations"></datalist></label>
+        <label>招聘批次<input id="market-batch" class="field" type="search" list="market-batches" placeholder="例如 日常实习"><datalist id="market-batches"></datalist></label>
+        <label>毕业届别<select id="market-graduation" class="field"><option value="">全部届别</option><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option></select></label>
+        <label class="market-check"><input id="market-include-unknown" type="checkbox" checked>包含未注明届别</label>
+        <button id="market-reset" type="button" class="secondary button">重置筛选</button>
+      </div>
+      <div class="market-bulk">
+        <span id="market-count" role="status"></span>
+        <span id="market-job-actions" class="market-job-actions"><button id="market-select-all" class="text-button" type="button">全选筛选结果</button>
+        <button id="market-clear" class="text-button" type="button">清空选择</button>
+        <button id="market-add-selected" class="button" type="button">加入流程表</button>
+        <label class="market-check"><input id="market-confirm" type="checkbox">添加前确认</label></span>
+      </div>
+      <p id="market-notice" role="status"></p>
+      <p id="market-catalog-status" role="status"></p>
+      <p id="market-save" class="save-label" role="status"></p>
+      <p id="market-missing" class="market-summary"></p>
+      <p id="market-last-import" class="market-summary" role="status"></p>
+      <div class="application-table-wrap" role="region" tabindex="0" aria-label="岗位与招聘入口">
+        <table class="application-table market-table">
+          <thead id="market-job-head"><tr><th scope="col"><input id="market-select-page" type="checkbox" aria-label="选择本页"></th><th scope="col">岗位 / 入口</th><th scope="col">公司</th><th scope="col">工作地点</th>
+            <th scope="col">招聘批次</th><th scope="col">入库时间</th><th scope="col">截止日期</th>
+            <th scope="col">来源</th><th scope="col">原始链接</th><th scope="col">操作</th></tr></thead>
+          <thead id="market-entry-head" hidden><tr><th>公司名称</th><th>企业性质</th><th>参考年份</th><th>往年招聘开始</th><th>往年招聘结束</th><th>招聘官网</th><th>核对来源</th><th>备注</th></tr></thead>
+          <tbody id="market-rows"></tbody>
+        </table>
+      </div>
+      <div class="market-pagination" aria-label="分页">
+        <label>每页<select id="market-page-size" class="field"><option>10</option><option>30</option><option>100</option></select>条</label>
+        <button id="market-prev" class="secondary button" type="button">上一页</button>
+        <span id="market-pages"></span><button id="market-next" class="secondary button" type="button">下一页</button>
+        <label>跳至<select id="market-page" class="field" aria-label="跳转页码"></select>页</label>
+      </div>
+      <div class="market-footer-actions"><button id="market-import" class="secondary button" type="button" disabled>导入记录</button><span class="static-preview-label">运营上传请使用正式站管理端</span></div>
+      <p id="market-empty" class="application-empty"></p>
+      <dialog id="market-import-dialog" class="application-dialog" aria-labelledby="market-import-title">
+        <form id="market-import-form">
+          <h2 id="market-import-title">导入岗位市场</h2>
+          <div class="application-form-grid">
+            <label>记录类型<select class="field" name="type">
+              <option value="job">岗位信息</option><option value="entry">公司招聘</option>
+            </select></label>
+            <label>来源网页链接<input class="field" type="url" name="documentUrl"></label>
+            <label class="application-form-wide">表格内容
+              <textarea class="field" name="rows" rows="7" required aria-describedby="market-import-hint" placeholder="把表头和数据一起粘贴在这里"></textarea>
+            </label>
+          </div>
+          <p id="market-import-hint" class="market-summary">支持 JSON 数组或带表头的表格。请依据原始招聘网页独立整理，来源应指向原始发布者。可用列包括公司、岗位或入口名称、工作地点、招聘批次、介绍、更新日期、截止日期和原始链接。请在原始链接列粘贴网址。</p>
+          <p id="market-import-feedback" role="status" class="market-summary"></p>
+          <div class="application-dialog-actions">
+            <button id="market-import-close" type="button" class="secondary button">关闭</button>
+            <button type="submit" class="button">导入并去重</button>
+          </div>
+        </form>
+      </dialog>
+    </section>
+  </main>
+
+  <main id="applications-view" class="view" hidden>
+    <section class="application-board container" aria-labelledby="applications-title">
+      <div class="application-heading">
+        <h1 id="applications-title">投递流程表</h1>
+        <div class="application-actions"><span id="application-save" class="save-label" role="status"></span><button id="application-add" class="primary button" type="button">添加记录</button></div>
+      </div>
+      <div class="application-filters">
+        <label>岗位<input id="application-search" class="field" type="search" placeholder="搜索岗位名称"></label>
+        <label>公司<input id="application-company" class="field" type="search" placeholder="公司名称"></label>
+        <label>城市<input id="application-location" class="field" type="search" placeholder="例如 北京（含全国）"></label>
+        <label>招聘批次<input id="application-batch" class="field" type="search" list="application-batches" placeholder="例如 日常实习"><datalist id="application-batches"></datalist></label>
+        <label>企业性质<input id="application-nature" class="field" type="search" list="application-natures" placeholder="例如 央企"><datalist id="application-natures"></datalist></label>
+        <label>毕业届别<select id="application-graduation" class="field"><option value="">全部届别</option><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option></select></label>
+        <label class="market-check"><input id="application-include-unknown" type="checkbox" checked>包含未注明届别</label>
+        <label>状态<select id="application-filter" class="field" aria-label="筛选状态"><option value="">全部状态</option></select></label>
+        <button id="application-reset" class="secondary button" type="button">重置筛选</button><span id="application-count" role="status"></span>
+      </div>
+      <div class="application-bulk"><span id="application-selected-count">已选 0 条</span><button id="application-select-all" class="text-button" type="button">全选筛选结果</button><button id="application-clear-selection" class="text-button" type="button">清空选择</button><button id="application-delete-selected" class="secondary button" type="button" disabled>删除所选</button></div>
+      <div id="application-error" role="status" hidden></div>
+      <div class="application-table-wrap"><table class="application-table"><thead><tr>
+        <th><input id="application-select-visible" type="checkbox" aria-label="选择筛选结果"></th><th>公司名称</th><th>公司性质</th><th>岗位名称</th><th>工作地址</th><th>招聘批次</th><th>岗位介绍</th><th>状态</th><th>岗位 / 招聘链接</th><th aria-label="投递操作"></th><th>更新时间</th><th>投递截止时间</th><th>距离截止</th><th>操作</th>
+      </tr></thead><tbody id="application-rows"></tbody></table></div>
+      <p id="application-empty" class="application-empty" hidden>还没有投递记录，可以先添加一个岗位。</p>
+    </section>
+    <dialog id="application-dialog" aria-labelledby="application-dialog-title">
+      <form id="application-form" novalidate>
+        <div class="application-heading"><h2 id="application-dialog-title">添加投递记录</h2><button id="application-close" class="text-button" type="button">关闭</button></div>
+        <div class="application-form-grid">
+          <label>公司名称<input class="field" name="company"></label>
+          <label>公司性质<input class="field" name="nature" placeholder="例如 民营、国企、外企"></label>
+          <label>岗位名称<input class="field" name="role"></label>
+          <label>工作地址<input class="field" name="location" placeholder="城市、区域或详细地址"></label>
+          <label>招聘批次<input class="field" name="batch" placeholder="例如 2027 春招、暑期实习"></label>
+          <label>状态<input class="field" name="status" list="application-status-options" placeholder="选择或输入自己的状态"></label>
+          <datalist id="application-status-options"><option value="未投递"><option value="已投递"><option value="笔试"><option value="一面"><option value="二面"><option value="终面"><option value="Offer"><option value="被拒"><option value="已撤回"></datalist>
+          <label class="application-form-wide">岗位 / 公司招聘链接<input class="field" name="sourceUrl" type="text" placeholder="链接或备注，之后再补也可以"></label>
+          <label class="application-form-wide">岗位介绍<textarea class="field" name="description" rows="5" placeholder="粘贴官方岗位介绍、学历与经历要求"></textarea></label>
+          <label>招聘更新时间<input class="field" type="date" name="recruitmentUpdated"></label>
+          <label>投递截止时间<input class="field" type="date" name="deadline"></label>
+          <label>毕业届别要求<input class="field" name="graduationYear" placeholder="可留空，例如 2028"></label><input type="hidden" name="appliedAt">
+        </div>
+        <p id="application-form-error" role="alert"></p>
+        <div class="application-form-actions"><button class="primary button" type="submit">保存记录</button></div>
+      </form>
+    </dialog>
+  </main>
+
+  <main id="extension-view" class="view" hidden>
+    <div class="container extension-page">
+      <section class="extension-banner">
+        <div class="extension-art" aria-hidden="true"><span class="extension-glyph">↓</span><span class="extension-lines"><i></i><i></i><i></i></span></div>
+        <div>
+          <p class="eyebrow"><span></span> MICROSOFT EDGE 扩展</p>
+          <h1>网申表单助手</h1>
+          <p>复用保存在扩展里的资料，辅助填写招聘表单。填写后可以回到原网页核对，再由你提交。</p>
+          <a href="https://zhiyouni-career-notes.foxythyme5.chatgpt.site/#extension" class="button primary" target="_blank" rel="noopener noreferrer">到正式站获取插件</a>
+          <span class="version">v1.9.19 · ZIP 安装包</span>
+        </div>
+      </section>
+      <section class="extension-instructions">
+        <h2>安装方式</h2>
+        <ol>
+          <li>下载并解压安装包，保留包含 <code>manifest.json</code> 的文件夹。</li>
+          <li>在 Edge 地址栏打开 <button class="text-button" type="button" id="copy-extension" title="复制地址">edge://extensions/</button>，开启「开发人员模式」。</li>
+          <li>点击「加载解压缩的扩展」，选择刚解压的文件夹。</li>
+          <li>打开网申页后，点击工具栏中的网申表单助手图标即可使用。</li>
+        </ol>
+        <p>如果已经装好原版，可以直接继续使用。扩展中的网申资料保存在当前浏览器，工作台里的文档在登录后保存到对应账号。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container footer"><a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">职</span> 职有你</a><nav aria-label="页脚导航"><a href="#faq">常见问题</a><a href="#contact">联系与反馈</a><a href="#extension">获取插件</a></nav><span>投递有进度，面试有准备。</span></footer>
+  <dialog id="phone-dialog" class="phone-dialog" aria-labelledby="phone-title">
+    <form id="phone-form">
+      <div class="phone-heading"><span class="brand-icon" aria-hidden="true">职</span><button id="phone-close" class="text-button" type="button">关闭</button></div>
+      <p class="phone-badge">本地测试</p><h2 id="phone-title">欢迎来到职有你</h2><p class="phone-intro">使用手机号和测试验证码登录。首次登录会建立本地文档空间。</p>
+      <label>手机号<input id="phone-number" class="field" type="tel" autocomplete="tel" inputmode="numeric" placeholder="测试可用 13800138000" required pattern="1[3-9][0-9]{9}"></label>
+      <label>验证码<span class="phone-code-row"><input id="phone-code" class="field" aria-label="验证码" inputmode="numeric" autocomplete="one-time-code" placeholder="6 位验证码" required pattern="[0-9]{6}"><button type="button" id="phone-send" class="button secondary">获取测试验证码</button></span></label>
+      <div id="phone-test-box" class="phone-test-box" hidden>本次测试验证码<strong id="phone-test-code"></strong><small>在本机生成，五分钟内有效。</small></div>
+      <p id="phone-error" class="phone-error" role="alert"></p>
+      <button id="phone-submit" class="button primary phone-submit" type="submit">登录 / 注册</button>
+    </form>
+  </dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
