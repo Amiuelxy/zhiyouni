@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8txFxozMmdUP618uqc6mv2OmC3ldN573Rkc4LdyYPEs='; style-src 'unsafe-inline'; frame-src 'self'; base-uri 'none'">
+<title>职有你 · 只读文档</title>
+<style>body{margin:0;background:#faf9f7;color:#40372e;font:16px system-ui,sans-serif}p{margin:18vh auto;text-align:center;padding:16px}iframe{display:block;border:0;width:100%;height:100dvh}[hidden]{display:none!important}</style>
+<p role="status">正在打开只读文档…</p><iframe hidden sandbox title="职有你只读文档"></iframe>
+<script type="module">var d={p:"\u6B63\u6587",h1:"\u4E00\u7EA7\u6807\u9898",h2:"\u4E8C\u7EA7\u6807\u9898",h3:"\u4E09\u7EA7\u6807\u9898"};function u(e){if(typeof e!="string")return"";if(/^#[0-9a-f]{6}$/i.test(e))return e.toLowerCase();let t=/^rgb\(\s*(\d{1,3}),\s*(\d{1,3}),\s*(\d{1,3})\s*\)$/i.exec(e);return!t||t.slice(1).some(o=>Number(o)>255)?"":"#"+t.slice(1).map(o=>Number(o).toString(16).padStart(2,"0")).join("")}function m(e){if(!e||!Object.hasOwn(d,e.type)||typeof e.text!="string")return null;let t={type:e.type,text:e.text};if(!Array.isArray(e.marks))return t;let o=[],c=0;for(let r of e.marks){if(!r||!Number.isInteger(r.start)||!Number.isInteger(r.end)||r.start<c||r.end<=r.start||r.end>e.text.length)continue;let a={start:r.start,end:r.end};for(let n of["bold","italic","underline"])r[n]===!0&&(a[n]=!0);let s=u(r.color);s&&(a.color=s),Object.keys(a).length>2&&(o.push(a),c=a.end)}return o.length&&(t.marks=o),t}function l(e){return e.replace(/[&<>"']/g,t=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[t])}function f(e){let{type:t,text:o,marks:c=[]}=e,r=t==="p"?"p":"h"+(Number(t[1])+1),a="",s=0;for(let n of c){a+=l(o.slice(s,n.start));let i=l(o.slice(n.start,n.end));n.bold&&(i="<strong>"+i+"</strong>"),n.italic&&(i="<em>"+i+"</em>"),n.underline&&(i="<u>"+i+"</u>"),n.color&&(i='<span style="color:'+n.color+'">'+i+"</span>"),a+=i,s=n.end}return"<"+r+">"+(a+l(o.slice(s))||"<br>")+"</"+r+">"}function p(e){let t=l(e.title.trim()||"\u672A\u547D\u540D\u6587\u6863"),o=e.blocks.map(m).filter(Boolean).map(f).join("");return`<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<meta name="robots" content="noindex,nofollow"><title>${t} \xB7 \u804C\u6709\u4F60</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f7;color:#24211d;font:17px/1.8 system-ui,sans-serif}
+main{max-width:780px;margin:auto;padding:clamp(24px,6vw,70px) clamp(18px,5vw,44px)}
+header{margin-bottom:28px;border-bottom:1px solid #dedbd5;padding-bottom:20px}
+header p{color:#735843;font-size:.85rem;margin:0 0 10px}h1,h2,h3,h4{line-height:1.4;overflow-wrap:anywhere}
+h1{margin:0;font-size:clamp(1.7rem,5vw,2.55rem)}article p{margin:.55em 0;white-space:pre-wrap;overflow-wrap:anywhere}
+article :is(h2,h3,h4){white-space:pre-wrap;margin:1.3em 0 .45em}
+@media print{body{background:white}main{padding:0}}
+</style>
+<main><header><p>\u804C\u6709\u4F60 \xB7 \u53EA\u8BFB\u6587\u6863</p><h1>${t}</h1></header><article>${o}</article></main></html>`}async function h(e){if(e.length>4+Math.ceil(12e3/3)*4||!/^#v1\.[a-zA-Z0-9_-]+$/.test(e))throw new Error("\u65E0\u6548\u7684\u6587\u6863\u94FE\u63A5");let t=e.slice(4).replaceAll("-","+").replaceAll("_","/"),o=Uint8Array.from(atob(t),n=>n.charCodeAt(0)),c=new Blob([o]).stream().pipeThrough(new DecompressionStream("gzip")).getReader(),r=[],a=0;for(;;){let{done:n,value:i}=await c.read();if(n)break;if(a+=i.byteLength,a>15e5)throw await c.cancel(),new Error("\u6587\u6863\u8D85\u8FC7\u67E5\u770B\u9650\u5236");r.push(i)}let s=JSON.parse(await new Blob(r).text());if(typeof s?.title!="string"||!Array.isArray(s.blocks))throw new Error("\u65E0\u6CD5\u8BFB\u53D6\u6587\u6863");return s}try{let e=await h(location.hash);document.title=(e.title||"\u672A\u547D\u540D\u6587\u6863")+" \xB7 \u804C\u6709\u4F60";let t=document.querySelector("iframe");t.srcdoc=p(e),t.hidden=!1,document.querySelector("p").hidden=!0}catch{document.querySelector("p").textContent=location.hash?"\u94FE\u63A5\u65E0\u6548\u6216\u4E0D\u5B8C\u6574\u3002":"\u8BF7\u6253\u5F00\u5206\u4EAB\u8005\u53D1\u6765\u7684\u5B8C\u6574\u6587\u6863\u94FE\u63A5\u3002"}
+</script></html>
